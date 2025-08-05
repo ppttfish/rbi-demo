@@ -1,0 +1,21 @@
+{
+  "name": "browser-mirror-server",
+  "version": "1.0.0",
+  "description": "浏览器镜像服务端",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "stop": "taskkill /f /im node.exe",
+    "kill-port": "netstat -ano | findstr :3001"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "puppeteer": "^21.0.0",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

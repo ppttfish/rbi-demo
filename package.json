@@ -1,0 +1,15 @@
+{
+  "name": "browser-mirror-system",
+  "version": "1.0.0",
+  "description": "浏览器镜像系统",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../web && pnpm install",
+    "dev:server": "cd server && npm run dev",
+    "dev:web": "cd web && pnpm dev",
+    "start:server": "cd server && npm start",
+    "start:web": "cd web && pnpm preview"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
